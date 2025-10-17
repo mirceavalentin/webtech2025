@@ -1,0 +1,17 @@
+const birthYears = [2000, 2010, 2002, 2008, 2009, 1998];
+
+// write the ages greater than 18 using filter
+const currentYear = new Date().getFullYear();
+
+const filterYears = (birthYears, currentYear) =>
+{
+    return(birthYears.filter((year)=>{
+            if(currentYear - year >= 18)
+                return true;
+            else
+                return false;
+        }
+    ))
+}
+
+console.log(filterYears(birthYears,currentYear));
